@@ -1,0 +1,1 @@
+If you want to invite this bot you can use [this link](https://discordapp.com/oauth2/authorize?&client_id=709705136259334296&scope=bot&permissions=8)
