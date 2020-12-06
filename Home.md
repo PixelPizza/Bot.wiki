@@ -1,4 +1,6 @@
-Welcome to the PixelPizza wiki!
+![Pixel Pizza Logo](https://user-images.githubusercontent.com/60853956/97776540-4c446980-1b69-11eb-9fdc-98b4ab65be6b.png)
+
+# Welcome to the Pixel Pizza wiki!
 
 Pixel Pizza is a discord bot made with discord.js. It's made by [jaronetje](https://github.com/jaronetje)
 
